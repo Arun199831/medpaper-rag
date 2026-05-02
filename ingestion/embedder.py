@@ -48,5 +48,5 @@ def store_chunks(chunks: list) -> QdrantVectorStore:
         url=settings.qdrant_url,
         collection_name=settings.collection_name,
     )
-    logger.info(f"Stored {len(chunks)} chunks in Qdrant")
+    logger.info(f"Stored {len(chunks)} chunks in Qdrant database")
     return vectorstore

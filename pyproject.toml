@@ -20,4 +20,5 @@ dependencies = [
     "rank-bm25>=0.2.2",
     "sentence-transformers>=5.4.1",
     "streamlit>=1.56.0",
+    "torchvision>=0.26.0",
 ]
