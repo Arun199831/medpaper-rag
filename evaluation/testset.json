@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is metformin primarily used for?",
+    "ground_truth": "Metformin is primarily used for the treatment of type 2 diabetes mellitus."
+  },
+  {
+    "question": "What effect does metformin have on cognitive performance?",
+    "ground_truth": "Metformin may reduce the likelihood of cognitive impairment by 4-45% and shows improvements in short-term and episodic memory."
+  },
+  {
+    "question": "What is the role of miR-378a-3p in metformin action?",
+    "ground_truth": "miR-378a-3p participates in metformin mechanism of action on C2C12 cells under hyperglycemia."
+  },
+  {
+    "question": "What is idiopathic pulmonary fibrosis?",
+    "ground_truth": "Idiopathic pulmonary fibrosis is a chronic progressive lung disease with high morbidity and limited treatment options."
+  },
+  {
+    "question": "What is the relationship between type 2 diabetes and idiopathic pulmonary fibrosis?",
+    "ground_truth": "Type 2 diabetes mellitus is a common comorbid illness among patients with idiopathic pulmonary fibrosis."
+  },
+  {
+    "question": "How does metformin affect hepatic glucose production?",
+    "ground_truth": "Metformin is mostly known for its hepatic anti-gluconeogenic effect inhibiting hepatic glucose production."
+  },
+  {
+    "question": "What neuroprotective effects does metformin have?",
+    "ground_truth": "Metformin may act as a neuroprotective agent by improving endothelial function mitigating neuroinflammation and oxidative stress."
+  },
+  {
+    "question": "What cognitive domains does metformin improve?",
+    "ground_truth": "Metformin may improve short-term and episodic memory domains in patients with type 2 diabetes."
+  },
+  {
+    "question": "What is the quality of evidence for metformin and cognitive function?",
+    "ground_truth": "The quality of evidence is low necessitating cautious interpretation and more accurate research."
+  },
+  {
+    "question": "What cells were studied in metformin mechanism research?",
+    "ground_truth": "C2C12 cells were studied to understand metformin mechanism of action under hyperglycemia."
+  },
+  {
+    "question": "What is the MMSE score association with metformin?",
+    "ground_truth": "A WMD of minus 0.68 for MMSE scores indicates a moderate association between metformin use and impaired cognitive function."
+  },
+  {
+    "question": "How does metformin affect patients with pulmonary fibrosis and diabetes?",
+    "ground_truth": "Metformin was evaluated for clinical benefit in patients with idiopathic pulmonary fibrosis and type 2 diabetes using a national claims-based cohort analysis."
+  },
+  {
+    "question": "What future research is recommended for metformin and cognition?",
+    "ground_truth": "Future studies should assess impact of metformin on cognitive function in individuals with cognitive impairment and dementia."
+  },
+  {
+    "question": "What percentage of studies showed neurodegenerative effects of metformin?",
+    "ground_truth": "32% of studies supported neurodegenerative effects of metformin on cognitive function."
+  },
+  {
+    "question": "What is hyperglycemia?",
+    "ground_truth": "Hyperglycemia refers to elevated blood glucose levels a key feature of type 2 diabetes."
+  },
+  {
+    "question": "What pathway does metformin activate in the brain?",
+    "ground_truth": "Metformin promotes cell survival neural differentiation proliferation and anti-inflammatory processes in the brain."
+  },
+  {
+    "question": "What is the study design used in the pulmonary fibrosis paper?",
+    "ground_truth": "A national claims-based cohort analysis was used to evaluate clinical benefit of metformin in pulmonary fibrosis patients."
+  },
+  {
+    "question": "What are the contradictory findings about metformin and cognition?",
+    "ground_truth": "Contradictory results exist with some studies showing cognitive improvement and others showing neurodegenerative effects."
+  },
+  {
+    "question": "What is the main conclusion about metformin and cognitive impairment risk?",
+    "ground_truth": "Metformin use is associated with a 4-45% reduction in the likelihood of cognitive impairment in type 2 diabetes patients."
+  },
+  {
+    "question": "What health outcomes were evaluated in the pulmonary fibrosis study?",
+    "ground_truth": "The study evaluated health outcomes and risk of death among patients with idiopathic pulmonary fibrosis and type 2 diabetes."
+  }
+]
